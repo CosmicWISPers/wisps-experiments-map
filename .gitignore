@@ -1,0 +1,6 @@
+.DS_Store
+*.key
+*.pdf
+
+_site/*
+*_old*
